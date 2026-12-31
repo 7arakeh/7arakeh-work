@@ -1,0 +1,12 @@
+// Sample 1 (Khalil / Constant Folding): constant arithmetic, ternary, array index
+print(4 * 5 + 2);
+int a = (10 + 2) * (3 + 1);
+print(a);
+int arr[6];
+arr[1 + 2] = 7 * 3;
+print(arr[2 + 1]);
+print((1 < 2) ? (6 * 7) : (9 - 4));
+print((5 == 5) ? 100 : 200);
+print((3 > 4) ? 111 : 222);
+int n = 8;
+print(n * (2 + 3));            // must not fold: variable operand

@@ -1,0 +1,333 @@
+{
+  "configs": [
+    "none",
+    "cf",
+    "cp",
+    "dce",
+    "sr",
+    "peep"
+  ],
+  "samples": {
+    "tests/sample1.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 116,
+        "sha256": "96676299a6816579d48bce5f8ef2b1e0cd8ac6fb78d77ecd7d5347c379df02ea"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 154,
+        "sha256": "984f2bad3135881aa07f41c14f98bbd7b18f894d13d317087f3e75d54a490e39"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 305,
+        "sha256": "2afea61abe6b7bf06d76bb8a8c84f287769eaba5dec7f2696157d29934a5ef6f"
+      },
+      "none": {
+        "error": null,
+        "instructions": 305,
+        "sha256": "2afea61abe6b7bf06d76bb8a8c84f287769eaba5dec7f2696157d29934a5ef6f"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 197,
+        "sha256": "0b769a82783c3306f94558bc7c2df5e48a116d84555c0caaf087f4bb81b05418"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 305,
+        "sha256": "b371d7145ca23c3f1aaef66a80c28736ee6275420cca798194badced663da3d8"
+      }
+    },
+    "tests/sample10.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 60,
+        "sha256": "23152bbed1f2a1646eb7ed6dd394979a8bedcfb285814d66bd4153c95a1ebc27"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 30,
+        "sha256": "987d12b21d801a0a63e833585567d4b60081fc3769fd89bd1e1074d97bc5048d"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 60,
+        "sha256": "23152bbed1f2a1646eb7ed6dd394979a8bedcfb285814d66bd4153c95a1ebc27"
+      },
+      "none": {
+        "error": null,
+        "instructions": 60,
+        "sha256": "23152bbed1f2a1646eb7ed6dd394979a8bedcfb285814d66bd4153c95a1ebc27"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 38,
+        "sha256": "1bb59f0be2f83160e1fdbae964ea15dd73db8c58104aaa2b9303d88b06e69abc"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 60,
+        "sha256": "40fcf0342e03efb8ebc8c10e5628a0fdbdf81c5473d4ffc78f41b498d464380d"
+      }
+    },
+    "tests/sample2.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 227,
+        "sha256": "629acda7f2582dbcd168c46cce0da3754882765507ce5c0c662ff7d2020802aa"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 257,
+        "sha256": "f9e35eeadebe1c693548997d008d6b786a148541a459a8002544584c2635642b"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 307,
+        "sha256": "5e30c96c927ad34b234c9dc08fa510cc5fd06ebcb09ed2def8b46488b2677084"
+      },
+      "none": {
+        "error": null,
+        "instructions": 307,
+        "sha256": "5e30c96c927ad34b234c9dc08fa510cc5fd06ebcb09ed2def8b46488b2677084"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 202,
+        "sha256": "fd35ec4607de997b53e162b6ce0f08378b41c74144fc69abd912e656edb32c8e"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 307,
+        "sha256": "7e3fba399cc313638c1b62e8d7c9458b00679408765dd0d5c40ad0d2b45fb0b3"
+      }
+    },
+    "tests/sample3.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 73,
+        "sha256": "cd695b426532e3d382b0bc90ca56a9d86e0bdc01369e020af412f2a548349506"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 73,
+        "sha256": "cd695b426532e3d382b0bc90ca56a9d86e0bdc01369e020af412f2a548349506"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 73,
+        "sha256": "cd695b426532e3d382b0bc90ca56a9d86e0bdc01369e020af412f2a548349506"
+      },
+      "none": {
+        "error": null,
+        "instructions": 73,
+        "sha256": "cd695b426532e3d382b0bc90ca56a9d86e0bdc01369e020af412f2a548349506"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 44,
+        "sha256": "fd9ed5bab3008a3da703e4f5d02ea77bed876ef522a22716bd3c2876783ed9eb"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 73,
+        "sha256": "cd695b426532e3d382b0bc90ca56a9d86e0bdc01369e020af412f2a548349506"
+      }
+    },
+    "tests/sample4.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 74,
+        "sha256": "0afd47787cfb180c9999cfecd0743d6363b0dcb52209e59f7e66c4a3e09c5920"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 74,
+        "sha256": "0afd47787cfb180c9999cfecd0743d6363b0dcb52209e59f7e66c4a3e09c5920"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 74,
+        "sha256": "0afd47787cfb180c9999cfecd0743d6363b0dcb52209e59f7e66c4a3e09c5920"
+      },
+      "none": {
+        "error": null,
+        "instructions": 74,
+        "sha256": "0afd47787cfb180c9999cfecd0743d6363b0dcb52209e59f7e66c4a3e09c5920"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 45,
+        "sha256": "7afeab741d1e8378c8e8ba96c8920a8843e637a2ad2c491180c201bc6e943678"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 74,
+        "sha256": "0afd47787cfb180c9999cfecd0743d6363b0dcb52209e59f7e66c4a3e09c5920"
+      }
+    },
+    "tests/sample5.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 88,
+        "sha256": "0fc6f6aabc0e988914587d450862a4fe7e3f9371382e5bdc08605088608f11a3"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 88,
+        "sha256": "0fc6f6aabc0e988914587d450862a4fe7e3f9371382e5bdc08605088608f11a3"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 88,
+        "sha256": "0fc6f6aabc0e988914587d450862a4fe7e3f9371382e5bdc08605088608f11a3"
+      },
+      "none": {
+        "error": null,
+        "instructions": 88,
+        "sha256": "0fc6f6aabc0e988914587d450862a4fe7e3f9371382e5bdc08605088608f11a3"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 61,
+        "sha256": "f19193a159054c1356ae19984bded2bcabdb07a77d2b27c3e862122ca1c499f9"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 88,
+        "sha256": "0fc6f6aabc0e988914587d450862a4fe7e3f9371382e5bdc08605088608f11a3"
+      }
+    },
+    "tests/sample6.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "d0904028f77d549a63479839ae5df14bdd398e038f6754e4725dddd9ae85480f"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "d0904028f77d549a63479839ae5df14bdd398e038f6754e4725dddd9ae85480f"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "d0904028f77d549a63479839ae5df14bdd398e038f6754e4725dddd9ae85480f"
+      },
+      "none": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "d0904028f77d549a63479839ae5df14bdd398e038f6754e4725dddd9ae85480f"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 38,
+        "sha256": "653127029dec12135cd85ba649c6ba157990b21579d4bf9f7c29cab8fb43a016"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "d0904028f77d549a63479839ae5df14bdd398e038f6754e4725dddd9ae85480f"
+      }
+    },
+    "tests/sample7.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 50,
+        "sha256": "58bb3f665bf0c6ef03d09e69bf198a709df1edbad1aa8ecbd52bd1a22cebadbe"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 40,
+        "sha256": "7123b7d146943a86480c829cf36b7a6ff50cbd92b3d3628dbaa0cd0109aaf9b2"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 50,
+        "sha256": "58bb3f665bf0c6ef03d09e69bf198a709df1edbad1aa8ecbd52bd1a22cebadbe"
+      },
+      "none": {
+        "error": null,
+        "instructions": 50,
+        "sha256": "58bb3f665bf0c6ef03d09e69bf198a709df1edbad1aa8ecbd52bd1a22cebadbe"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 28,
+        "sha256": "dc6d2ce3a55cc2729b1c0327bc0716b83b968ddfc220240822346902c76e038f"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 50,
+        "sha256": "58bb3f665bf0c6ef03d09e69bf198a709df1edbad1aa8ecbd52bd1a22cebadbe"
+      }
+    },
+    "tests/sample8.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 34,
+        "sha256": "ffaecdba3ffe1fb12863212da8eb81d0641504fd07cd010cf3f6b7b5f98df7dd"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 24,
+        "sha256": "0726112882192155523144a9273bc24c43aa7ab32d73e6935f988274db3fb2ee"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "94b7211cecbb42e3a230b400a4ffde3a1f26ddb4e28329e3b7ad069c4960582f"
+      },
+      "none": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "94b7211cecbb42e3a230b400a4ffde3a1f26ddb4e28329e3b7ad069c4960582f"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 36,
+        "sha256": "bf46485ff9ba88dac2bb1bbbc187e3138a14d3bdbfa1db64dd4c194e79a8109b"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 54,
+        "sha256": "20386c660fe1a5b5e4ac0a138245114d19f088d885569ae49e991f09432cd180"
+      }
+    },
+    "tests/sample9.txt": {
+      "cf": {
+        "error": null,
+        "instructions": 41,
+        "sha256": "1e69d1b16bff834d7b5fc13ad4302afdaed6ce81d671793b10c76de766f042b5"
+      },
+      "cp": {
+        "error": null,
+        "instructions": 41,
+        "sha256": "1e69d1b16bff834d7b5fc13ad4302afdaed6ce81d671793b10c76de766f042b5"
+      },
+      "dce": {
+        "error": null,
+        "instructions": 18,
+        "sha256": "1db630831dbb75b2d8c63cdd775ef2ae9606aca20dc862c944d78c9138062f0b"
+      },
+      "none": {
+        "error": null,
+        "instructions": 41,
+        "sha256": "1e69d1b16bff834d7b5fc13ad4302afdaed6ce81d671793b10c76de766f042b5"
+      },
+      "peep": {
+        "error": null,
+        "instructions": 23,
+        "sha256": "73dedc22c5e09c72da75c38a8f3745132c26c3f4d57b37bf6778fc7bbbd41b51"
+      },
+      "sr": {
+        "error": null,
+        "instructions": 41,
+        "sha256": "1e69d1b16bff834d7b5fc13ad4302afdaed6ce81d671793b10c76de766f042b5"
+      }
+    }
+  },
+  "schema": 1
+}
